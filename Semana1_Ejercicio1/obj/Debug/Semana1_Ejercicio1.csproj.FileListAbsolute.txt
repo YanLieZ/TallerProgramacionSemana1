@@ -1,0 +1,7 @@
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\obj\Debug\Semana1_Ejercicio1.csproj.AssemblyReference.cache
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\obj\Debug\Semana1_Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\bin\Debug\Semana1_Ejercicio1.exe.config
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\bin\Debug\Semana1_Ejercicio1.exe
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\bin\Debug\Semana1_Ejercicio1.pdb
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\obj\Debug\Semana1_Ejercicio1.exe
+C:\Users\GAMER\source\repos\Semana1_Ejercicio1\Semana1_Ejercicio1\obj\Debug\Semana1_Ejercicio1.pdb
