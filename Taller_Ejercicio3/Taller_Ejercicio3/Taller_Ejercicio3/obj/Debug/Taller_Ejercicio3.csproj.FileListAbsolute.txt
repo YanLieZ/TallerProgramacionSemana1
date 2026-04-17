@@ -1,0 +1,7 @@
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\bin\Debug\Taller_Ejercicio3.exe.config
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\bin\Debug\Taller_Ejercicio3.exe
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\bin\Debug\Taller_Ejercicio3.pdb
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\obj\Debug\Taller_Ejercicio3.csproj.AssemblyReference.cache
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\obj\Debug\Taller_Ejercicio3.csproj.CoreCompileInputs.cache
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\obj\Debug\Taller_Ejercicio3.exe
+D:\TULUS\TercerCiclo\Taller\Programación\Programación_Yan\Taller_Ejercicio3\Taller_Ejercicio3\obj\Debug\Taller_Ejercicio3.pdb
